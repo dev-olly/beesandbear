@@ -1,0 +1,15 @@
+.DS_Store
+.env
+frontend/node_modules/
+backend/.venv/
+backend/database.db
+backend/build/
+backend/dist/
+backend/wheels/
+backend/*.egg-info/
+backend/*.pyc
+backend/*.pyo
+backend/*.pyd
+backend/*.pyw
+backend/*.pyz
+backend/*.pywz
